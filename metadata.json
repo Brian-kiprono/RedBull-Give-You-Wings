@@ -1,0 +1,6 @@
+{
+  "name": "Red Bull — Gives You Wings",
+  "description": "High-energy Red Bull homepage featuring full-quality continuous video, global motorsport and extreme sports disciplines, beverage lineup, and 2026 event calendar.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
